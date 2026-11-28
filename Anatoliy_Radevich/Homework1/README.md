@@ -32,3 +32,18 @@ git add README.md
 git commit -m "Added description in README.md"
 git checkout master
 git merge feature-branch
+git push origin master
+
+##Homework3
+git log
+*I see logs in console with commits, hashes and branches, author, dates*
+<Shift+q>
+git log --oneline
+*I see short hashes and commits*
+git log --oneline --graph --all
+*I see tree of project with hashes and commits*
+git log --stat
+*I see stats and list of changed files*
+*Selected commit 0f7b9fc2ff529a3863a91c91e7e0b0adbdeadf89*
+git show 0f7b9fc2ff529a3863a91c91e7e0b0adbdeadf89
+
