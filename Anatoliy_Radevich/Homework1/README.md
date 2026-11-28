@@ -101,3 +101,17 @@ git push -u origin bug-fix
 *git reset --soft HEAD~1*
 *git reset --mixed HEAD~1*
 *git reset --hard HEAD~1*
+
+## Task6
+*"Another" branch will another branch*
+git checkout -b another
+git checkout -b experimental-feature
+sudo nano Anatoliy_Radevich/Homework1/README.md
+*Wrote text*
+git stash
+git checkout another
+sudo nano Anatoliy_Radevich/Homework1/README.md
+*Wrote text*
+git add Anatoliy_Radevich/Homework1/README.md
+git commit -m "Changes in another-branch before applying stash"
+git stash pop
