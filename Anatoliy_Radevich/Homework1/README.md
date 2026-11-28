@@ -1,4 +1,4 @@
-## Preparation
+## Homework1
 1) forked data https://github.com/pluhin/sa.it-academy.by to my Github-repository
 2) created VM on Ubuntu 24.04 (2GB RAM, 20GB HDD)
 3) wrote commands in console
@@ -22,3 +22,13 @@ git add .
 git commit -m "Add homework"
 git push origin md-sa2-37-26
 *In my repository pushed the button "Pull request"*
+
+##Homework2 (I wrote here short decription)
+git checkout -b feature-branch
+*cd to /sa.it-academy.by/Anatoliy_Radevich/Homework1*
+sudo nano README.md
+*Edited and saved current file*
+git add README.md
+git commit -m "Added description in README.md"
+git checkout master
+git merge feature-branch
