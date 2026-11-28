@@ -1,4 +1,4 @@
-## Homework0
+## Task0
 1) forked data https://github.com/pluhin/sa.it-academy.by to my Github-repository
 2) created VM on Ubuntu 24.04 (2GB RAM, 20GB HDD)
 3) wrote commands in console
@@ -23,7 +23,7 @@ git commit -m "Add homework"
 git push origin md-sa2-37-26
 *In my repository pushed the button "Pull request"*
 
-## Homework1
+## Task1
 *I know how to do this because I did it 100 times*
 *It's senseless to do that again and fill in my git-repo with useless info*
 sudo mkdir MyProject
@@ -36,7 +36,7 @@ git add README.md
 git commit -m "My commit for local repo"
 
 
-## Homework2 (I wrote here short decription)
+## Task2 (I wrote here short decription)
 git checkout -b feature-branch
 *cd to /sa.it-academy.by/Anatoliy_Radevich/Homework1*
 sudo nano README.md
@@ -47,7 +47,7 @@ git checkout master
 git merge feature-branch
 git push origin master
 
-## Homework3
+## Task3
 git log
 *I see logs in console with commits, hashes and branches, author, dates*
 <Shift+q>
@@ -63,7 +63,7 @@ git add README.md
 git commit -m "Added a text for task №3"
 git push origin master
 
-##Homework4
+## Task4
 git log --oneline --graph --all
 *I selected commit 0f7b9fc2ff529a3863a91c91e7e0b0adbdeadf89 for tagging*
 git tag v1.0 0f7b9fc
@@ -77,6 +77,27 @@ git tag -a v2.0 -m "Added new tag v.2.0"
 git show v1.0
 git show v2.0
 <Shift+q>
-git checkout -b master
-git add README.md
+*cd to ~/sa.it-academy.by* 
+git checkout master
+git add Anatoliy_Radevich/Homework1/README.md
+git commit -m "Added tags for task 4"
 git push origin master
+
+## Task5
+git checkout -b bug-fix
+sudo nano Anatoliy_Radevich/Homework1/README.md
+*Wrote changes*
+git add Anatoliy_Radevich/Homework1/README.md
+git commit -m "First bug fix change"
+nano Anatoliy_Radevich/Homework1/README.md
+*Wrote changes again*
+git add Anatoliy_Radevich/Homework1/README.md
+git commit -m "Second bug fix change"
+git reset HEAD~1
+git status
+*overview of changes*
+git push -u origin bug-fix
+*read about*
+*git reset --soft HEAD~1*
+*git reset --mixed HEAD~1*
+*git reset --hard HEAD~1*
