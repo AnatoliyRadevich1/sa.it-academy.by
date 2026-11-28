@@ -76,6 +76,7 @@ git commit -m "Added tags for task №4"
 git tag -a v2.0 -m "Added new tag v.2.0"
 git show v1.0
 git show v2.0
-git init
+<Shift+q>
+git checkout -b master
 git add README.md
 git push origin master
